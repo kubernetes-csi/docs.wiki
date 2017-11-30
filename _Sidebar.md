@@ -1,4 +1,5 @@
 [Home](Home)
-* Users
-* Developers
+* [Setup](Setup)
+* [Drivers](Drivers)
+* [Development](Development)
 * [References](References)
