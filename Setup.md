@@ -10,6 +10,17 @@ For example, you can add the following arguments to your API server:
 --runtime-config=storage.k8s.io/v1alpha1=true
 ```
 
+### Developers
+
+If you are a developer and are using the script `cluster/kube-up.sh` from the Kubernetes repo, then you can set values using the following environment variables:
+
+```
+export KUBE_RUNTIME_CONFIG="storage.k8s.io/v1alpha1=true"
+export KUBE_FEATURE_GATES="CSIPersistentVolume=true"
+```
+
+### Confirming the setup
+
 Once the system is up, to confirm if the runtime config has taken effect, the following command should return that there are no resources and not return an error:
 
 ```bash
