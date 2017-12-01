@@ -1,3 +1,11 @@
 This page shows the user how to setup their Kubernetes cluster enable support for CSI drivers.
 
 # Cluster Requirements
+The Kubernetes v1.9 must be setup to support the new technologies required to enable CSI integration. To enable this new technology both the feature gate `CSIPersistentVolume=true` and the runtime config `storage.k8s.io/v1alpha1=true` must be set on the Kubernetes API servers.
+
+For example, you can add the following arguments to your API server:
+
+```
+--feature-gates=CSIPersistentVolume=true \
+--runtime-config=storage.k8s.io/v1alpha1=true
+```
