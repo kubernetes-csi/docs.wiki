@@ -3,3 +3,6 @@ Welcome to the Kubernets-CSI documentation repository. Here you will find inform
 
 ## Project status: Alpha
 CSI support for Kubernetes 1.9 is released as Alpha. This means that while we have worked hard to integrate CSI with Kubernetes, there may be issues. We recommend use only for testing due to increased risk.
+
+## Installation
+Please see the [Setup](Setup) page for instructions on how to setup Kubernetes support with CSI.
