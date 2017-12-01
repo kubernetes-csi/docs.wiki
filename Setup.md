@@ -46,4 +46,4 @@ spec:
 ```
 
 ## CSI Driver Deployment
-Now that Kubernetes has been setup to 
+tbd
