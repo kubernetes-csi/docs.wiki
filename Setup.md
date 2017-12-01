@@ -12,8 +12,8 @@ For example, you can add the following arguments to your API server:
 
 Once the system is up, to confirm if the runtime config has taken effect, the following command should return that there are no resources and not return an error:
 
-```
-kubectl get volumeattachments
+```bash
+$ kubectl get volumeattachments
 ```
 
 To confirm that the feature gate has taken effect, submit the following fake PersistentVolume specification. If it is accepted, then we can confirm that the feature gate has been set correctly, and you may go ahead and delete it:
