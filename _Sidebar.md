@@ -1,5 +1,6 @@
 [Home](Home)
 * [Setup](Setup)
+* [Usage](Usage)
 * [Drivers](Drivers)
 * [Development](Development)
 * [References](References)
