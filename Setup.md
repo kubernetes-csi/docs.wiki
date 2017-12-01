@@ -34,3 +34,5 @@ spec:
         readOnly: false
 ```
 
+## CSI Driver Deployment
+Now that Kubernetes has been setup to 
