@@ -1,1 +1,3 @@
-tbd
+There are two main models of how to use storage in Kubernetes and CSI drivers may support one or both models. These models include either the usage of pre-provisioned volumes or dynamic provisioned volumes. Please check the documentation of your specific driver for more information.
+
+Pre-provisioned drivers work just as they did before, where the administrator would create a [_PersistentVolume_](https://kubernetes.io/docs/concepts/storage/persistent-volumes) specification which would describe the volume to be used.
