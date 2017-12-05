@@ -3,5 +3,5 @@
 * [Deployment](Deployment)
     * [Drivers](Drivers)
 * [Usage](Usage)
-* [Development](Development)
+* [Developing a driver](Development)
 * [References](References)
