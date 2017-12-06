@@ -4,7 +4,7 @@
     * [Deployment](Deployment)
     * [Drivers](Drivers)
     * [Usage](Usage)
-* [Developers](Development)
+* [Development](Development)
     * [Developing a CSI driver](CSI-Driver)
     * [Deploying in Kubernetes](CSI-Kubernetes)
 * [Developing a driver](Development)
