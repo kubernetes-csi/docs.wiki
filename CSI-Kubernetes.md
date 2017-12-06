@@ -2,9 +2,9 @@ This page describes to CSI driver developers how to deploy their driver onto a K
 
 In Kubernetes 1.9 there are three main components that need to communicate with the CSI driver. Those are:
 
-* [external-attacher](https://github.com/kubernetes-csi/external-attacher): Sidecar container that watches Kubernetes VolumeAttachment objects and triggers ControllerPublish and ControllerUnpublish operations against a CSI endpoint.
-* [external-provisioner](https://github.com/kubernetes-csi/external-provisioner): Sidecar container that watches Kubernetes PersistentVolumeClaim objects and triggers CreateVolume and DeleteVolume operations against a CSI endpoint.
-* [driver-registrar](https://github.com/kubernetes-csi/driver-registrar): Sidecar container that registers the CSI driver with kubelet, and adds the drivers custom NodeId to a label on the Kubernetes Node API Object
+* [external-attacher](https://github.com/kubernetes-csi/external-attacher): Sidecar container that watches Kubernetes _VolumeAttachment_ objects and triggers CSI _ControllerPublish_ and _ControllerUnpublish_ operations against a driver endpoint.
+* [external-provisioner](https://github.com/kubernetes-csi/external-provisioner): Sidecar container that watches Kubernetes _PersistentVolumeClaim_ objects and triggers CSI _CreateVolume_ and _DeleteVolume_ operations against a driver endpoint.
+* [driver-registrar](https://github.com/kubernetes-csi/driver-registrar): Sidecar container that registers the CSI driver with kubelet, and adds the drivers custom NodeId to a label on the Kubernetes Node API Object. It does this by communicating with the _Identity_ service on the CSI driver and also calling the CSI _GetNodeId_ operation.
 
 
 
