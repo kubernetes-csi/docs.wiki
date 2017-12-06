@@ -1,6 +1,6 @@
 [Home](Home)
 * [Kubernetes Setup](Setup)
-* [Using a CSI Driver](Usage)
+* [Using a CSI Driver](Users)
     * [Deployment](Deployment)
     * [Drivers](Drivers)
     * [Usage](Usage)
