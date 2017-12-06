@@ -5,6 +5,6 @@
 * [Usage](Usage)
 * [Development](Development)
     * [Developing a CSI driver](CSI-Driver)
-    * [Deploying a driver in Kubernetes](CSI-Kubernetes)
+    * [Deploying in Kubernetes](CSI-Kubernetes)
 * [Developing a driver](Development)
 * [References](References)
