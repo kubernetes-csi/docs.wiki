@@ -4,9 +4,9 @@ The following are a set of CSI driver which can be used on Kubernetes 1.9:
 Name | Status | More Information
 -----|--------|-------
 [NFS](https://github.com/kubernetes-csi/drivers/tree/master/pkg/nfs) | Sample | 
-[HostPath](https://github.com/kubernetes-csi/drivers/tree/master/pkg/hostpath) | Sample |
+[HostPath](https://github.com/kubernetes-csi/drivers/tree/master/pkg/hostpath) | Sample | Only use for a single node tests.
 [Flexvolume](https://github.com/kubernetes-csi/drivers/tree/master/pkg/flexadapter) | Sample |
-[Mock Driver](https://github.com/thecodeteam/gocsi/tree/master/mock) | Sample |
+[Mock Driver](https://github.com/thecodeteam/gocsi/tree/master/mock) | Sample | Only use for development tests.
 
 ### Production Drivers
 
