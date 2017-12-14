@@ -67,10 +67,6 @@ For more examples and information see:
 * [external-attacher side car container](https://github.com/kubernetes-csi/external-attacher/blob/master/pkg/connection/connection_test.go)
 * [Golang GoMock](https://github.com/golang/mock)
 
-mocking and the driver calls on the gRPC servier
-
-https://github.com/kubernetes-csi/csi-test/blob/b46921b199f080e29502c818d9143cad810e0a6a/test/co_test.go#L67-L116
-
 ## Mock Driver
 The [mock driver](https://github.com/thecodeteam/gocsi/tree/master/mock) from _TheCodeTeam_ can also be used to test your application for functional tests. For convenience, we provide a containerized version which can be used as follows:
 
