@@ -7,4 +7,5 @@
 * [Development](Development)
     * [Developing a CSI driver](CSI-Driver)
     * [Deploying in Kubernetes](CSI-Kubernetes)
+    * [Testing](Testing)
 * [References](References)
