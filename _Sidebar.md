@@ -8,4 +8,6 @@
     * [Developing a CSI driver](CSI-Driver)
     * [Deploying in Kubernetes](CSI-Kubernetes)
     * [Testing](Testing)
+        * [Clients](Testing-Clients)
+        * [Drivers](Testing-Drivers)
 * [References](References)
