@@ -71,8 +71,16 @@ mocking and the driver calls on the gRPC servier
 
 https://github.com/kubernetes-csi/csi-test/blob/b46921b199f080e29502c818d9143cad810e0a6a/test/co_test.go#L67-L116
 
-### Mock Driver
+## Mock Driver
+The [mock driver](https://github.com/thecodeteam/gocsi/tree/master/mock) from _TheCodeTeam_ can also be used to test your application for functional tests. For convenience, we provide a containerized version which can be used as follows:
 
-### HostPath Driver
+```
+$ docker run -d --rm -e CSI_ENDPOINT=tcp://:34555 -p 34555:34555 docker.io/k8scsi/mock-plugin
+$ csc controller list-volumes -v 0.1.0 --endpoint tcp://127.0.0.1:34555
+```
+
+Where [_csc_](https://github.com/thecodeteam/gocsi/tree/master/csc) is _TheCodeTeam_'s sample test client.
+
+## HostPath Driver
 
 # Drivers
