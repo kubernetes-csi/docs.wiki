@@ -2,5 +2,5 @@ This document describes to developers how they can test their CSI clients or dri
 
 ## Next
 
-* [Testing Clients](Test-Client)
-* [Testing Drivers](Test-Driver)
+* [Testing Clients](Testing-Client)
+* [Testing Drivers](Testing-Driver)
