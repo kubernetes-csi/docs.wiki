@@ -8,9 +8,11 @@ In Kubernetes 1.9 there are three new components that need to communicate with t
 * [driver-registrar](https://github.com/kubernetes-csi/driver-registrar): Sidecar container that registers the CSI driver with kubelet, and adds the drivers custom NodeId to a label on the Kubernetes Node API Object. It does this by communicating with the _Identity_ service on the CSI driver and also calling the CSI _GetNodeId_ operation.
 
 ## Kubernetes Componentes
-The following image shows the workflow between each of these components:
-
 **TBD**
+
+### Sidecar Containers
+
+![sidecar-container](https://github.com/kubernetes-csi/docs/wiki/images/sidecar-container.png)
 
 ### External Attacher
 
