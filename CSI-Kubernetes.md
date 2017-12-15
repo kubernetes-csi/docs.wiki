@@ -28,6 +28,9 @@ The Kubernetes kubelet runs on every node and is responsible for making the CSI 
 Deploying a CSI driver onto Kubernetes is highlighted in detail in [Section: _Recommended Mechanism for Deploying CSI Drivers on Kubernetes_](https://github.com/kubernetes/community/blob/master/contributors/design-proposals/storage/container-storage-interface.md#recommended-mechanism-for-deploying-csi-drivers-on-kubernetes), so we will provide here a brief explanation
 
 ### Example Deployment
+For full example deployment of the hostPath driver see [hostpath.yaml](https://github.com/lpabon/csi-workspace/blob/master/hostpath.yaml). This example also contains all the RBAC rules needed to be set so that the external-attacher and the external-provisioner operate correctly.
+
+> Note: This example uses a _DaemonSet_ to deploy the CSI driver on each of the nodes so that the kubelet can communicate with it. This is probably the correct method to deploy your driver. In the case of _hostPath_ driver, this will cause an issue if the application pod is scheduled on a different node as the one where the volume was allocated. This is there just as an example.
 
 ## More information
 For more information, please read [_CSI Volume Plugins in Kubernetes Design Doc_](https://github.com/kubernetes/community/blob/master/contributors/design-proposals/storage/container-storage-interface.md).
