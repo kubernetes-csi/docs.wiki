@@ -1,24 +1,21 @@
 This page describes to CSI driver developers how to deploy their driver onto a Kubernetes 1.9 cluster.
 
 ## Overview
-In Kubernetes 1.9 there are three new components that need to communicate with the CSI driver. Those are:
-
-* [external-attacher](https://github.com/kubernetes-csi/external-attacher): Sidecar container that watches Kubernetes _VolumeAttachment_ objects and triggers CSI _ControllerPublish_ and _ControllerUnpublish_ operations against a driver endpoint.
-* [external-provisioner](https://github.com/kubernetes-csi/external-provisioner): Sidecar container that watches Kubernetes _PersistentVolumeClaim_ objects and triggers CSI _CreateVolume_ and _DeleteVolume_ operations against a driver endpoint.
-* [driver-registrar](https://github.com/kubernetes-csi/driver-registrar): Sidecar container that registers the CSI driver with kubelet, and adds the drivers custom NodeId to a label on the Kubernetes Node API Object. It does this by communicating with the _Identity_ service on the CSI driver and also calling the CSI _GetNodeId_ operation.
-
-## Kubernetes Componentes
-**TBD**
+In Kubernetes 1.9 there are three new components plus the kubelet that enable CSI drivers to provide storage to Kubernetes. The new components are sidecar containers which are responsible for communication with both Kubernetes and the CSI driver, making the appropriate CSI calls for their respectful Kubernetes events.
 
 ### Sidecar Containers
+![sidecar-container](https://github.com/kubernetes-csi/docs/wiki/images/sidecar-container.png)[Source](https://docs.google.com/a/greatdanedata.com/drawings/d/1JExJ_98dt0NAsJ7iI0_9loeTn2rbLeEcpOMEvKrF-9w/edit?usp=sharing)
 
-![sidecar-container](https://github.com/kubernetes-csi/docs/wiki/images/sidecar-container.png)
+Sidecar containers manage Kubernetes events and make the appropriate calls to the CSI driver. These are the _external attacher_, _external provisioner_, and the _driver registrar_.
 
 ### External Attacher
+[external-attacher](https://github.com/kubernetes-csi/external-attacher): Sidecar container that watches Kubernetes _VolumeAttachment_ objects and triggers CSI _ControllerPublish_ and _ControllerUnpublish_ operations against a driver endpoint.
 
 ### External Provisioner
+[external-provisioner](https://github.com/kubernetes-csi/external-provisioner): Sidecar container that watches Kubernetes _PersistentVolumeClaim_ objects and triggers CSI _CreateVolume_ and _DeleteVolume_ operations against a driver endpoint.
 
 ### Driver Registrar
+[driver-registrar](https://github.com/kubernetes-csi/driver-registrar): Sidecar container that registers the CSI driver with kubelet, and adds the drivers custom NodeId to a label on the Kubernetes Node API Object. It does this by communicating with the _Identity_ service on the CSI driver and also calling the CSI _GetNodeId_ operation.
 
 ### Kubelet
 
