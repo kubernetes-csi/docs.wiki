@@ -36,5 +36,4 @@ Container Storage client, or [csc](https://github.com/thecodeteam/gocsi/tree/mas
 $ csc controller list-volumes -v 0.1.0 --endpoint <your csi driver endpoint>
 ```
 
-## E2E Testing in Kuberntes
 
