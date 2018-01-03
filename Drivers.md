@@ -14,7 +14,8 @@ Name | Status | More Information
 
 Name | Status | More Information
 -----|--------|-------
-Portworx | Alpha | CSI implementation is available [here](https://github.com/libopenstorage/openstorage/tree/master/csi) which can be used as an example also.
+[Portworx](https://portworx.com/) | Alpha | CSI implementation is available [here](https://github.com/libopenstorage/openstorage/tree/master/csi) which can be used as an example also.
+[OpenSDS](https://www.opensds.io/) | Beta | For more information, please visit [releases](https://github.com/opensds/nbp/releases) and https://github.com/opensds/nbp/tree/master/csi
 
 ## Testing
 There are multiple ways to test your driver. Please see [Testing Drivers](Testing-Drivers) for more information.
