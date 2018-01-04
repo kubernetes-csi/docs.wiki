@@ -1,3 +1,9 @@
+# ‼️ Deprecated ‼️ 
+Go to https://kubernetes-csi.github.io/docs/ for the latest.
+
+Go to https://github.com/kubernetes-csi/docs to see how to edit the book.
+
+
 The following are a set of CSI driver which can be used on Kubernetes 1.9:
 
 > NOTE: If you would like your driver to be added to this table, please create an issue in this repo with the information you would like to add here.
