@@ -1,3 +1,8 @@
+# ‼️ Deprecated ‼️ 
+Go to https://kubernetes-csi.github.io/docs/ for the latest.
+
+Go to https://github.com/kubernetes-csi/docs to see how to edit the book.
+
 If you are writing a CSI client, like a CO or a side car container, then you can use some of the following methods to test your application.
 
 * _csi-test unit test mock driver_: The csi-test repo provides an automatically generated Golang mock code to be used for unit tests.
