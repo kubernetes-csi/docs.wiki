@@ -1,3 +1,9 @@
+# ‼️ Deprecated ‼️ 
+Go to https://kubernetes-csi.github.io/docs/ for the latest.
+
+Go to https://github.com/kubernetes-csi/docs to see how to edit the book.
+
+
 This page describes to CSI driver developers how to deploy their driver onto a Kubernetes 1.9 cluster.
 
 ## Overview
