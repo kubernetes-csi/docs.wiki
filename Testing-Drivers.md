@@ -1,3 +1,9 @@
+# ‼️ Deprecated ‼️ 
+Go to https://kubernetes-csi.github.io/docs/ for the latest.
+
+Go to https://github.com/kubernetes-csi/docs to see how to edit the book.
+
+
 There are multiple ways to test your driver, some still in development. This page will describe each of the multiple methods to test your driver.
 
 ## Unit Testing
