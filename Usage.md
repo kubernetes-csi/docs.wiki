@@ -1,3 +1,9 @@
+# ‼️ Deprecated ‼️ 
+Go to https://kubernetes-csi.github.io/docs/ for the latest.
+
+Go to https://github.com/kubernetes-csi/docs to see how to edit the book.
+
+
 There are two main models of how to use storage in Kubernetes with CSI drivers. These models include either the usage of pre-provisioned volumes or dynamic provisioned volumes. Please check the documentation of your specific driver for more information.
 
 ### Pre-provisioned volumes
